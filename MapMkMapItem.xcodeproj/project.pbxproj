@@ -6,17 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9A26EB1B2EB2D3EC0033C87D /* Complete Copilot code.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A26EB162EB2D3EC0033C87D /* Complete Copilot code.swift */; };
+		9A26EB1C2EB2D3EC0033C87D /* MapItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A26EB172EB2D3EC0033C87D /* MapItemDetailView.swift */; };
+		9A26EB1D2EB2D3EC0033C87D /* MapItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A26EB182EB2D3EC0033C87D /* MapItemListView.swift */; };
+		9A26EB1E2EB2D3EC0033C87D /* MapMkMapItemApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A26EB192EB2D3EC0033C87D /* MapMkMapItemApp.swift */; };
+		9A26EB1F2EB2D3EC0033C87D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9A26EB152EB2D3EC0033C87D /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9A26EB002EB27A7D0033C87D /* MapMkMapItem.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MapMkMapItem.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A26EB152EB2D3EC0033C87D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9A26EB162EB2D3EC0033C87D /* Complete Copilot code.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Complete Copilot code.swift"; sourceTree = "<group>"; };
+		9A26EB172EB2D3EC0033C87D /* MapItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapItemDetailView.swift; sourceTree = "<group>"; };
+		9A26EB182EB2D3EC0033C87D /* MapItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapItemListView.swift; sourceTree = "<group>"; };
+		9A26EB192EB2D3EC0033C87D /* MapMkMapItemApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapMkMapItemApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		9A26EB022EB27A7D0033C87D /* MapMkMapItem */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MapMkMapItem;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9A26EAFD2EB27A7D0033C87D /* Frameworks */ = {
@@ -32,7 +37,7 @@
 		9A26EAF72EB27A7D0033C87D = {
 			isa = PBXGroup;
 			children = (
-				9A26EB022EB27A7D0033C87D /* MapMkMapItem */,
+				9A26EB1A2EB2D3EC0033C87D /* MapMkMapItem */,
 				9A26EB012EB27A7D0033C87D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +48,18 @@
 				9A26EB002EB27A7D0033C87D /* MapMkMapItem.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9A26EB1A2EB2D3EC0033C87D /* MapMkMapItem */ = {
+			isa = PBXGroup;
+			children = (
+				9A26EB152EB2D3EC0033C87D /* Assets.xcassets */,
+				9A26EB182EB2D3EC0033C87D /* MapItemListView.swift */,
+				9A26EB172EB2D3EC0033C87D /* MapItemDetailView.swift */,
+				9A26EB192EB2D3EC0033C87D /* MapMkMapItemApp.swift */,
+				9A26EB162EB2D3EC0033C87D /* Complete Copilot code.swift */,
+			);
+			path = MapMkMapItem;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +76,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				9A26EB022EB27A7D0033C87D /* MapMkMapItem */,
 			);
 			name = MapMkMapItem;
 			packageProductDependencies = (
@@ -109,6 +123,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9A26EB1F2EB2D3EC0033C87D /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +134,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9A26EB1B2EB2D3EC0033C87D /* Complete Copilot code.swift in Sources */,
+				9A26EB1C2EB2D3EC0033C87D /* MapItemDetailView.swift in Sources */,
+				9A26EB1D2EB2D3EC0033C87D /* MapItemListView.swift in Sources */,
+				9A26EB1E2EB2D3EC0033C87D /* MapMkMapItemApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,11 +275,14 @@
 				DEVELOPMENT_TEAM = 57FFAJH9VL;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Location Always and When In Use";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app requires access to the devices's location";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +310,14 @@
 				DEVELOPMENT_TEAM = 57FFAJH9VL;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Location Always and When In Use";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app requires access to the devices's location";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

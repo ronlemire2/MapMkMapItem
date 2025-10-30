@@ -11,7 +11,7 @@ import SwiftUI
 struct MapMkMapItemApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MapItemListView()
         }
     }
 }
